@@ -28,6 +28,10 @@ import customtkinter as ctk
 from eth_account import Account
 from mnemonic import Mnemonic
 from bip_utils import Bip39SeedGenerator, Bip44, Bip44Coins
+from PyInstaller.utils.hooks import collect_all
+
+datas, binaries, hiddenimports_extra = collect_all('coincurve')
+hiddenimports += hiddenimports_extra
 
 import aiohttp
 import requests

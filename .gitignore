@@ -1,0 +1,10 @@
+buil
+dist
+__pycache__
+*.spec  
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.log
+*.bak
